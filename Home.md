@@ -1,1 +1,25 @@
-Welcome to the docs wiki!
+Like listening to music but have questions about the service? Keep reading and we might be able to answer some: 
+
+### Fans
+
+* [Listening to music]()
+* [Accessing your friends playlists]()
+* [Supporting your favorite artists]()
+
+### Artists
+
+Are you an artist? This info might interest you:
+
+* [Why am I interested?]()
+* [Start receiving royalties]()
+* [Connect with your fans]()
+
+### Developers
+
+Developers that want to use Streamsonic's API in their applications can use this as a reference:
+
+* [Setup and Authentication]()
+* [List of Endpoints]()
+* [Using the CLI]{)
+
+If things are still unclear or you continue to have any sort of problem with Streamsonic, in any of the above categories, don't hesitate to [contact us](http://streamsonic.net/support).
