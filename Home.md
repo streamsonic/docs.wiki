@@ -1,4 +1,4 @@
-Like listening to music but have questions about the service? Keep reading and we might be able to answer some: 
+Like listening to music but have questions about Streamsonic? Keep reading and we might be able to answer some: 
 
 ### Fans
 
