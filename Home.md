@@ -20,6 +20,6 @@ Want to use the Streamsonic API in your application? It's free and easy to acces
 
 * [Setup and Authentication]()
 * [List of Endpoints]()
-* [Using the CLI]{)
+* [Using the CLI]()
 
 If things are still unclear or you continue to have any sort of problem with Streamsonic, in any of the above categories, don't hesitate to [contact us](http://streamsonic.net/support).
