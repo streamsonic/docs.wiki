@@ -2,7 +2,7 @@ Like listening to music but have questions about Streamsonic? Keep reading and w
 
 ### Fans
 
-* [Listening to music]()
+* [How to enjoy your to music]()
 * [Accessing your friends playlists]()
 * [Supporting your favorite artists]()
 
