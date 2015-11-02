@@ -16,7 +16,7 @@ Are you an artist? This info might interest you:
 
 ### Developers
 
-Developers that want to use Streamsonic's API in their applications can use this as a reference:
+Want to use the Streamsonic API in your application? It's free and easy to access. Use the following as a reference:
 
 * [Setup and Authentication]()
 * [List of Endpoints]()
